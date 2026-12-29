@@ -1,0 +1,13 @@
+{
+  "name": "face-assets",
+  "private": true,
+  "type": "module",
+  "description": "Builds the textures of the face from the source photo (see make.mjs).",
+  "scripts": {
+    "build": "node make.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.4.0",
+    "sharp": "^0.35.6"
+  }
+}
